@@ -167,20 +167,7 @@ function App() {
 
      <p>tejaswinins.career@gmail.com</p>
 
-      <a
-        href="https://digitalheroesco.com"
-        target="_blank"
-        rel="noreferrer"
-      >
-        <button
-          style={{
-            padding: "10px 20px",
-            marginTop: "10px"
-          }}
-        >
-          Built for Digital Heroes
-        </button>
-      </a>
+     
     </div>
   );
 }
